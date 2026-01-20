@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+.slide
+{
+	  display: flex;
+    align-items: center;
+    justify-content: space-between;
+	gap: 10px;
+}
+.image img{
+
+	width: 450px;
+	padding: 15px 15px;
+
+}
+.content {
+    max-width: 450px;
+    padding: 20px;
+    color: white;               /* text color */
+    font-family: 'Arial', sans-serif;
+}
+
+.content h1 {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.content h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-top: 15px;
+    color:white; /* gold price color (optional) */
+}
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("backkk.jpg") no-repeat center / cover;
+}
+.quantity-box {
+    color: white;
+}
+
+
+
+
+
+
+
+.slide .content h1 {
+    color: var(--black);
+    font-size: 5rem;
+    padding: 0.5rem 0;
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    transform: translateX(-520px); /* adjust value as needed */
+	padding: 20px 0px;
+	
+}
+
+.btn.btn-outline-primary {
+    padding: 10px 10px;
+ background-color: rgb(0, 0, 0);
+}
+
+
+button
+{
+      background-color: rgb(165, 165, 165);  
+    border-radius: 10px;
+
+}
+
+
+//quntity//
+
+ body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+	    }
+
+    .checkout {
+        background-color: BABABA;
+        border-radius: 5px;
+        padding: 2px 20px;
+        max-width: 800px;
+		
+      
+       
+    }
+
+    .checkout h2 {
+        margin-bottom: 20px;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .quantity-box {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .quantity-box button {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .quantity-box input {
+        width: 50px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .total {
+        display: flex;
+        justify-content: space-between;
+        font-size: 20px;
+        font-weight: bold;
+        padding-top: 15px;
+    }
+	.total span
+	{
+		color: white;
+	}
+
+
+
+
+
+	//...............
+
+#petals {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+
+
+        .footer-bottom {
+  display: flex;
+  justify-content: space-between; /* Separates Payment from Verified */
+  align-items: flex-start;
+  padding: 20px;
+  background-color:  #d2d0d0;
+  font-family: sans-serif;
+      background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+}
+
+h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* This creates the horizontal row */
+.icon-row {
+  display: flex;
+  gap: 10px; /* Space between icons */
+  align-items: center;
+}
+
+/* Targeting the icons to set the size */
+.icon-row img {
+  height: 35px; /* Adjust this height to match your desired icon size */
+  width: auto;
+  border: 1px solid #e0e0e0; /* Light gray border like the image */
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+/* The PCI logo is usually a bit taller/different shape */
+.pci-logo {
+  height: 45px !important; 
+  border: none !important;
+}

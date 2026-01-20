@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="styl3.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+	 <link rel="" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+	<title></title>
+</head>
+<body>
+	<script type="module" src="review.jsx"> </script>
+	<header>
+		<div class="imagee">
+			<img class="ime" src="logo.png">
+			<a href="#"  class="logo"></a>
+		</div>
+<div class="navbar">
+	<a href="#">Home</a>
+	<a href="#dishes">Dishes<span class = "arrow">
+	</a>
+	<a href="#about">About</a>
+	
+	<a href="menu.html">Menu</a>
+	
+	<a href="testimonial-section">Riview</a>
+	<a href="#oder">Order</a>
+	</div>
+
+
+
+<div class="icon">
+
+	<i class="fas fa-bars" id="menu-bar"></i>
+     
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<div class="search-container">
+    <input type="text" placeholder="Search..." class="search-input">
+    <button class="search-btn">
+        <i class="fas fa-search" id="search-icon"></i>
+    </button>
+</div>
+	<a href="#" class="fas fa-heart"></a>
+
+
+
+
+
+
+
+	<a href="#" class="fas fa-shopping-cart"></a>
+
+
+
+
+
+
+
+
+	
+	<a href="index.html" class="fas fa-user"></a> <!-- Login Icon Added Here -->
+</div>
+
+
+</header>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spicy Noodles Slider</title>
+    <style>
+        /* Base Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        
+        .slider-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            background: #f5f4f4;
+            overflow: hidden;
+        }
+		
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0; /* Hidden by default */
+            transition: opacity 1s ease-in-out;
+            padding: 0 10%;
+        }
+
+        .slide.active {
+            opacity: 1; /* Only the active slide is visible */
+            z-index: 10;
+        }
+
+        /* Content Layout */
+        .content { flex: 1; max-width: 500px; }
+        .tagline { color: #27ae60; font-weight: 600; margin-bottom: 10px; }
+        .content h1 { font-size: 4rem; color: #1a2a4e; line-height: 1.1; margin-bottom: 20px; }
+        .content p { color: #666; margin-bottom: 20px; font-size: 1.1rem; }
+        .price { font-size: 1.5rem; font-weight: bold; color: #444; margin-bottom: 30px; }
+
+        .order-btn {
+            background: #1a2a4e;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+		
+
+        .image-box { flex: 1; text-align: center; }
+        .image-box img { width: 80%; max-width: 550px; }
+
+        /* Navigation Arrows */
+        .nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(26, 42, 78, 0.1);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 100;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+        .nav-btn:hover { background: #133417ee; color: white; }
+        #prev { left: 20px; }
+        #next { right: 20px; }
+
+
+		body
+		{
+            background-color: #0b3f29b3;
+
+
+		}
+		.content h1{
+			font-size: 70px;
+			font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+		}
+	.order-btn{
+   font-size: 15px;
+  
+
+	}
+    </style>
+</head>
+<body>
+
+<div class="slider-container">
+    <div class="slide active">
+        <div class="content">
+            <p class="tagline">Our Special Dish</p>
+            <h1>Spicy Noodles</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit natus dolor cuque?</p>
+            <p class="price">Rs 800.00</p>
+        <a href="nools.html">  <button class="order-btn">Order Now</button></a>
+        </div>
+        <div class="image-box">
+            <img src="noodlse.png" alt="Dish 1">
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="content">
+            <p class="tagline">Chef's Recommendation</p>
+            <h1>Chicken Ramen</h1>
+            <p>A delicious blend of traditional spices and savory chicken broth.</p>
+            <p class="price">Rs 950.00</p>
+         <a href="ckicken.html">   <button class="order-btn">Order Now</button></a>
+        </div>
+        <div class="image-box">
+            <img src="fride checken.png" alt="Dish 2">
+        </div>
+    </div>
+
+	 <div class="slide">
+        <div class="content">
+            <p class="tagline">Chef's Recommendation</p>
+            <h1>Chicken Ramen</h1>
+            <p>A delicious blend of traditional spices and savory chicken broth.</p>
+            <p class="price">Rs 950.00</p>
+         
+   <a href="pizza/pizza.html">   <button class="order-btn">Order Now</button></a>
+        </div>
+        <div class="image-box">
+            <img src="pizza.png" alt="Dish 2">
+        </div>
+    </div>
+ <button class="nav-btn" id="prev"  >❮</button>
+   <button class="nav-btn" id="next">❯</button>
+</div>
+
+<script>
+    const slides = document.querySelectorAll('.slide');
+    const nextBtn = document.querySelector('#next');
+    const prevBtn = document.querySelector('#prev');
+    let currentIndex = 0;
+    const intervalTime = 4000; // 4 seconds
+    let slideInterval;
+
+    function showNextSlide() {
+        // Remove active class from current
+        slides[currentIndex].classList.remove('active');
+        // Increment index
+        currentIndex = (currentIndex + 1) % slides.length;
+        // Add active class to next
+        slides[currentIndex].classList.add('active');
+    }
+
+    function showPrevSlide() {
+        slides[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        slides[currentIndex].classList.add('active');
+    }
+
+    // Auto Play function
+    function startAutoPlay() {
+        slideInterval = setInterval(showNextSlide, intervalTime);
+    }
+
+    // Stop and Restart Auto Play (when user clicks manually)
+    function restartTimer() {
+        clearInterval(slideInterval);
+        startAutoPlay();
+    }
+
+    // Event Listeners
+    nextBtn.addEventListener('click', () => {
+        showNextSlide();
+        restartTimer();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        showPrevSlide();
+        restartTimer();
+    });
+
+    // Start the loop automatically on page load
+    startAutoPlay();
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+<!--header section end-->
+
+<!--search form-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="features">
+    <div class="card-features">
+        <img src="https://cdn-icons-png.flaticon.com/512/2935/2935307.png" alt="Coffee">
+        <a href="dessert.html"><h3>Dessert Item</h3></a>
+        <p>
+            Beetroot water spinach okra water<br>
+            chestnut ricebean pea.
+        </p>
+    </div>
+
+    <div class="card-features">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Burger">
+        <a href="Juice/juice.html"><h3>Juice Item</h3></a>
+        <p>
+            Beetroot water spinach okra water<br>
+            chestnut ricebean pea.
+        </p>
+    </div>
+
+    <div class="card-features">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075929.png" alt="Drink">
+        <h3>EXCELLENT MENU</h3>
+        <p>
+            Beetroot water spinach okra water<br>
+            chestnut ricebean pea.
+        </p>
+    </div>
+</section>
+
+
+
+
+<html class="menu"></html>
+
+    <style>
+        :root {
+            --green: #27ae60; /* Defining the green color used in your image */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffffff;
+          
+            color: #333;
+        }
+
+        .navbar2 {
+            background-color: #ffffff;
+            padding: 20px 0;
+        }
+
+        .menu-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Filter Tabs */
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            padding: 10px 0px;
+        }
+
+        .tab, .tab_active {
+            background-color:  #ffffff;
+            padding: 15px 25px;
+            min-width: 140px;
+            cursor: pointer;
+            transition: 0.3s;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .tab h3, .tab_active h3 {
+            margin: 0;
+            font-size: 1.5rem; /* Adjusted for better fit */
+        }
+
+        /* Active and Hover State */
+        .tab_active, .tab:hover {
+            background: var(--green);
+            color: white;
+        }
+
+        /* Image Grid */
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+
+        }
+
+        .food-item {
+            overflow: hidden;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .food-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .food-item:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar2">
+    <div class="menu-container">
+        <nav class="filter-tabs">
+            <div class="tab_active"><h3>All Items</h3></div>
+            <div class="tab"><h3>Pizza</h3></div>
+            <div class="tab"><h3>Soup</h3></div>
+            <div class="tab"><h3>Kebab</h3></div>
+            <div class="tab"><h3>Steak</h3></div>
+        </nav>
+
+        <div class="food-grid">
+            <div class="food-item"><img src="g1 (3).jpg" alt="Kebab"></div>
+            <div class="food-item"><img src="soup.jpg" alt="Soup"></div>
+            <div class="food-item"><img src="g2.jpg" alt="Steak"></div>
+            <div class="food-item"><img src="g1 (1).jpg" alt="Pizza"></div>
+			  <div class="food-item"><img src="soup2.jpg" alt="Kebab"></div>
+            <div class="food-item"><img src="steak.jpg" alt="Soup"></div>
+            <div class="food-item"><img src="pizza3.jpg" alt="Steak"></div>
+            <div class="food-item"><img src="kebab1.jpg" alt="Pizza"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const tabs = document.querySelectorAll('.filter-tabs > div');
+    const foodItems = document.querySelectorAll('.food-item');
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', function() {
+            // 1. Move the active class (green background) to the clicked button
+            tabs.forEach(t => {
+                t.classList.remove('tab_active');
+                t.classList.add('tab');
+            });
+            this.classList.add('tab_active');
+            this.classList.remove('tab');
+
+            // 2. Get the category name from the H3 tag
+            const category = this.querySelector('h3').innerText.toLowerCase().trim();
+
+            // 3. Loop through images and show/hide based on the 'alt' text
+            foodItems.forEach(item => {
+                const imgAlt = item.querySelector('img').getAttribute('alt').toLowerCase();
+                
+                if (category === 'all items' || imgAlt === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
+
+
+<section>
+	</section>
+<section>
+	</section>
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="background">
+<div class="grid">
+
+    <div class="card wide">
+        <img src="gridpizza.jpg">
+        <div class="text">
+            <h2>PIZZA</h2>
+            <p>Italian Food</p>
+        </div>
+    </div>
+
+    <div class="card-Grid">
+        <img src="buger.jpg">
+        <div class="text">
+            <h2>BURGER</h2>
+            <p>Indian Food</p>
+        </div>
+    </div>
+
+    <div class="card big">
+        <img src="gridkabab.jpg">
+        <div class="text">
+            <h2>KABAB</h2>
+            <p>American Food</p>
+        </div>
+    </div>
+	<div class="card-Grid">
+        <img src="Grile chiken.jpg">
+        <div class="text">
+             <h2>Grile  Chiken</h2>
+            <p>Indian Food</p>
+        </div>
+    </div>
+
+    <div class="card-Grid">
+        <img src="soup.jpg">
+        <div class="text">
+            <h2>SOUP</h2>
+            <p>American Food</p>
+        </div>
+    </div>
+
+</div>
+
+   
+
+</div>
+
+</div>
+
+
+
+
+
+<section class="testimonial-section">
+  <div class="testimonial-container">
+    <button class="nav-arrow left-arrow" onclick="changeSlide(-1)">&#8592;</button>
+
+    <div class="testimonial-slides">
+      <div class="testimonial-slide active">
+        <h2 class="quote-title">Best Restaurant in Town</h2>
+        <p class="quote-text">The flavors are absolutely incredible. I've never had a better steak in my life!</p>
+        <div class="user-profile">
+          <div class="avatar-container"><img src="men1.jpg" alt="User 1"></div>
+          <h3 class="user-name">JONNY DOE</h3>
+          <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <h2 class="quote-title">Excellent Service</h2>
+        <p class="quote-text">The staff was so attentive and the atmosphere was perfect for our anniversary.</p>
+        <div class="user-profile">
+          <div class="avatar-container"><img src="user2.jpg" alt="User 2"></div>
+          <h3 class="user-name">SARAH JENKINS</h3>
+          <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <h2 class="quote-title">Authentic Taste</h2>
+        <p class="quote-text">Reminds me exactly of the food back home. Highly recommended for foodies!</p>
+        <div class="user-profile">
+          <div class="avatar-container"><img src="user3.jpg" alt="User 3"></div>
+          <h3 class="user-name">MARCO ROSSI</h3>
+          <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <h2 class="quote-title">Great Value</h2>
+        <p class="quote-text">Huge portions and very reasonable prices. We will definitely be coming back.</p>
+        <div class="user-profile">
+          <div class="avatar-container"><img src="user4.jpg" alt="User 4"></div>
+          <h3 class="user-name">LISA WANG</h3>
+          <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span></div>
+        </div>
+      </div>
+
+      <div class="testimonial-slide">
+        <h2 class="quote-title">Hidden Gem</h2>
+        <p class="quote-text">A quiet place with top-tier cooking. The dessert menu is a must-try.</p>
+        <div class="user-profile">
+          <div class="avatar-container"><img src="user5.jpg" alt="User 5"></div>
+          <h3 class="user-name">ALEX REED</h3>
+          <div class="stars"><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span></div>
+        </div>
+      </div>
+    </div>
+
+    <button class="nav-arrow right-arrow" onclick="changeSlide(1)">&#8594;</button>
+
+    <div class="dots-container">
+      <span class="dot active" onclick="setSlide(0)"></span>
+      <span class="dot" onclick="setSlide(1)"></span>
+      <span class="dot" onclick="setSlide(2)"></span>
+      <span class="dot" onclick="setSlide(3)"></span>
+      <span class="dot" onclick="setSlide(4)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section>
+	</section>
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer style="background-color: #1c1c1c; color: #ccc; font-family: Arial, sans-serif; padding: 40px 20px;">
+  <div class="footer-top" style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: 0 auto;">
+    
+    <!-- Column 1 -->
+    <div class="footer-column" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+      <h4 style="color: #888; font-size: 14px; margin-bottom: 15px;">Our Services</h4>
+      <ul style="list-style: none; padding: 0; line-height: 2;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">Transaction</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Exchange</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Investments</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Fantales</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Cookies</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Get In Touch</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-column" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+      <h4 style="color: #888; font-size: 14px; margin-bottom: 15px;">HELP</h4>
+      <ul style="list-style: none; padding: 0; line-height: 2;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">Help Center</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Authors</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-column" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+      <h4 style="color: #888; font-size: 14px; margin-bottom: 15px;">OUR COMMUNITY</h4>
+      <ul style="list-style: none; padding: 0; line-height: 2;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">Community</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Blog</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Meetups</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-column" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+      <h4 style="color: #888; font-size: 14px; margin-bottom: 15px;">MEET ENVATO</h4>
+      <ul style="list-style: none; padding: 0; line-height: 2;">
+        <li><a href="#" style="color: #fff; text-decoration: none;">About Envato</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Careers</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Privacy Policy</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Do not sell or share my personal information</a></li>
+        <li><a href="#" style="color: #fff; text-decoration: none;">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <!-- Logo & Stats -->
+    <div class="footer-logo" style="flex: 1; min-width: 200px; text-align: right;">
+      <img src="logo.png" alt="Envato Logo" style="margin-bottom: 15px;">
+      <div style="color: #fff; line-height: 1.6;">
+      
+      </div>
+    </div>
+
+  </div>
+
+  <hr style="border-color: #f5f5f5; margin: 30px 0;">
+
+  <!-- Bottom Links & Social Icons -->
+  <div class="footer-bottom" style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    <div>
+      <a href="#" style="color: #fff; margin-right: 15px; text-decoration: none; font-weight: bold;">Envato Elements</a>
+      <a href="#" style="color: #fff; margin-right: 15px; text-decoration: none; font-weight: bold;">Placeit by Envato</a>
+      <a href="#" style="color: #fff; margin-right: 15px; text-decoration: none; font-weight: bold;">Envato Tuts+</a>
+      <a href="#" style="color: #fff; margin-right: 15px; text-decoration: none; font-weight: bold;">All Products</a>
+      <a href="#" style="color: #fff; margin-right: 15px; text-decoration: none; font-weight: bold;">Sitemap</a>
+      <p style="color: #888; margin-top: 5px; font-size: 12px;">Price is in US dollars and excludes tax and handling fees</p>
+      <p style="color: #888; margin-top: 2px; font-size: 12px;">© 2026 Envato Pty Ltd. Trademarks and brands are the property of their respective owners.</p>
+    </div>
+    
+    <div class="social-icons" style="margin-top: 10px;">
+      <a href="#" style="color: #888; margin-left: 10px; font-size: 20px;">&#xf099;</a> <!-- Twitter -->
+      <a href="#" style="color: #888; margin-left: 10px; font-size: 20px;">&#xf09a;</a> <!-- Facebook -->
+      <a href="#" style="color: #888; margin-left: 10px; font-size: 20px;">&#xf16a;</a> <!-- YouTube -->
+      <a href="#" style="color: #888; margin-left: 10px; font-size: 20px;">&#xf16d;</a> <!-- Instagram -->
+      <a href="#" style="color: #888; margin-left: 10px; font-size: 20px;">&#xf0d2;</a> <!-- Pinterest -->
+    </div>
+  </div>
+</footer>
+
+<!-- Font Awesome CDN for Social Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+ 
+	<script src="script.js"></script>
+</body>
+</html>

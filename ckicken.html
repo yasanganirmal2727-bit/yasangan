@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="stylesheet" type="text/css" href="chiken.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+  
+  <div class="slide">
+				<div class="content">
+				
+                 <h1>Fried Chicken</h1>
+                 <p>lorem ipsumdolor sit amet cosectetur adipisicing elit. Sit natus dolor cuque?</p>
+                 <h2>Rs 3000.00</h2>
+            
+
+			</div>
+			<div class="image">
+				<img src="fride checken.png">
+			</div>
+
+
+
+
+			</div>
+
+
+
+		</div>
+		<div class="checkout">
+  
+
+   
+       
+
+        <div class="quantity-box">
+            <span>Quantity:</span>
+            <button onclick="changeQty(-1)">−</button>
+            <input type="text" id="qty" value="1" readonly>
+            <button onclick="changeQty(1)">+</button>
+        </div>
+   
+
+    <div class="total">
+        <span>Total:</span>
+        <span id="total">Rs 3000.00</span>
+    </div>
+</div>
+
+<div class="button-container">
+    <button type="button" class="btn btn-outline-primary">Add to Cart</button>
+</div>
+
+
+<div class="footer-bottom">
+  <div class="payment-section">
+    <h5>Payment Methods</h5>
+    <div class="icon-row">
+      <img src="visa.png" alt="Cash on Delivery">
+      <img src="visa1.png" alt="Visa">
+      <img src="visa2.png" alt="Mastercard">
+
+    </div>
+  </div>
+
+  <div class="verified-section">
+    <h5>Verified by</h5>
+    <div class="icon-row">
+      <img src="pngwing.com (8).png" alt="PCI DSS" class="pci-logo">
+    </div>
+  </div>
+</div>
+	  
+
+<script>
+    const price = 800;
+    const qtyInput = document.getElementById("qty");
+    const total = document.getElementById("total");
+
+    function changeQty(amount) {
+        let qty = parseInt(qtyInput.value);
+        qty += amount;
+
+        if (qty < 1) qty = 1;
+
+        qtyInput.value = qty;
+        total.textContent = `$${(price * qty).toLocaleString()}.00`;
+    }
+
+
+</script>
+<script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+     url("backkk.jpg") no-repeat center / cover;
+   
+}
+.title h1{
+     font-family: "Merriweather", serif;
+     color: rgb(237, 236, 236);
+    padding: 15px 45px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 250px;
+    gap: 15px;
+    padding: px 0px;
+}
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+.text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    z-index: 1;
+}
+.text h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+
+
+
+/* Container for the flip effect */
+.card {
+    perspective: 1000px; /* Gives the 3D depth */
+    background: transparent;
+    cursor: pointer;
+}
+
+/* The element that actually rotates */
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+/* Trigger the flip on hover */
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Position front and back on top of each other */
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; /* Hides back of element */
+    backface-visibility: hidden;
+    border-radius: 15px; /* Matches your image rounding */
+    overflow: hidden;
+}
+
+/* Style the Back Side */
+.card-back {
+    background-color: #222; /* Dark theme to match your UI */
+    color: white;
+    transform: rotateY(180deg); /* Pre-flip the back so it's hidden */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.card-back .price {
+    font-size: 2rem;
+    color: #ffcc00;
+    margin: 10px 0;
+}
+
+/* Ensure images cover the front fully */
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
